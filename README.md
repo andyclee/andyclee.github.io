@@ -1,6 +1,6 @@
 ## About
 
-I'm Andy, a fourth year PhD student (started Fall 2023) in the School of Computer Science at the University of Illinois Urbana-Champaign. I am advised by [Hari Sundaram](https://sundaram.cs.illinois.edu/) in the [Crowd Dynamics Lab](https://crowddynamicslab.github.io/). Broadly, I am interested in algorithmic game theory, mechanism design, optimization, and behaviorally informed learning. I am particularly interested in algorithms and mechanisms for managing agents with scarce attention and uncertain preferences.
+I'm Andy, a fourth year PhD candidate (started Fall 2023) in the School of Computer Science at the University of Illinois Urbana-Champaign. I am advised by [Hari Sundaram](https://sundaram.cs.illinois.edu/) in the [Crowd Dynamics Lab](https://crowddynamicslab.github.io/). Broadly, I am interested in algorithmic game theory, mechanism design, optimization, and behaviorally informed learning. I am particularly interested in algorithms and mechanism design for managing agents with scarce attention and uncertain preferences. My work has mostly focused on problems in social media and education.
 
 In my free time I enjoy racquet sports, cooking, and watching movies. I also help organize the Champaign-Urbana coffee club, please let me know if you are interested in joining. You may find some of my work, contact information, and a picture of my face below.
 
@@ -11,12 +11,12 @@ My resume is [available here](/ResearchResumeAUG26.pdf).
 1. Lee, Andy, and Hari Sundaram. "Auctioning Attention on Social Networks." arXiv preprint arXiv:2608.06665 (2026).
    - _An auction based method for eliciting content producers' values over the content they create; balances between the welfare of multiple stakeholders_
 2. Lee, Andy, Naina Balepur, and Hari Sundaram. "Friends with costs and benefits: community formation with myopic, boundedly-rational actors." Applied Network Science (2026).
-   - [Available here (open access](link.springer.com/article/10.1007/s41109-026-00835-x)
+   - [Available here (open access)](link.springer.com/article/10.1007/s41109-026-00835-x)
    - _Modeling resource constrained, boundedly rational agents in network formation, currently being expanded for resubmission_ 
-4. Lee, Andy C.. "Analysis of Covariance Intersection For Triangulation." , Aug. 2024.
+3. Lee, Andy C.. "Analysis of Covariance Intersection For Triangulation." , Aug. 2024.
    - [Available here](https://doi.org/10.2172/2429882)
    - _Covariance intersection based methods for object tracking_
-6. Dean, Abdullah, et al. "Firefighting on the hexagonal grid." Discrete Applied Mathematics 305 (2021): 16-22.
+4. Dean, Abdullah, et al. "Firefighting on the hexagonal grid." Discrete Applied Mathematics 305 (2021): 16-22.
    - [Available here (open access)](https://www.sciencedirect.com/science/article/pii/S0166218X21003383)
    - _Bounding spread in infinite planar graphs_
 
