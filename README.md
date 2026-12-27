@@ -1,8 +1,8 @@
 ## About
 
-I'm Andy, a fourth year PhD candidate (started Fall 2023) in the School of Computer Science at the University of Illinois Urbana-Champaign. I am advised by [Hari Sundaram](https://sundaram.cs.illinois.edu/) in the [Crowd Dynamics Lab](https://crowddynamicslab.github.io/). Broadly, I am interested in algorithmic game theory, mechanism design, optimization, and behaviorally informed learning. I am particularly interested in algorithms and mechanism design for managing agents with scarce attention and uncertain preferences. My work has mostly focused on problems in social media and education.
+I'm Andy, a fourth year PhD candidate (started Fall 2023) in the School of Computer Science at the University of Illinois Urbana-Champaign. I am advised by [Hari Sundaram](https://sundaram.cs.illinois.edu/) in the [Crowd Dynamics Lab](https://crowddynamicslab.github.io/). Broadly, I am interested in algorithmic game theory, mechanism design, optimization, and behaviorally informed learning. I am particularly interested in algorithms and mechanism design for managing agents with scarce attention and uncertain preferences. My work has mostly focused on problems in social media, education, and fair machine learning.
 
-In my free time I enjoy racquet sports, cooking, and watching movies. I also help organize the Champaign-Urbana coffee club, please let me know if you are interested in joining. You may find some of my work, contact information, and a picture of my face below.
+In my free time I enjoy racquet sports (tennis, racquetball), cooking, watching movies, and extremely amateurish photography. I also help organize the Champaign-Urbana coffee club, please let me know if you are interested in joining. You may find some of my work, contact information, and a picture of my face below.
 
 ### Work
 
@@ -20,9 +20,11 @@ My resume is [available here](/ResearchResumeAUG26.pdf).
    - [Available here (open access)](https://www.sciencedirect.com/science/article/pii/S0166218X21003383)
    - _Bounding spread in infinite planar graphs_
 
+In addition to my research work I have worked in internships at Viasat and Facebook where I worked on internal tooling and growth reporting respectively. Prior to grad school I worked at Facebook on the ads signals team. I have also worked at Sandia National Labs (see report on covariance intersection) and will be interning at Pinterest this coming summer 2027 working on RL focused research (please say hello if you will be in SF!).
+
 ### Teaching
 
-* TA CS173 Discrete Structures
+* Lead TA CS173 Discrete Structures
 * TA CS105 Intro CS for non-technical majors
 * TA CS225 Data Structures and Algorithms
 
