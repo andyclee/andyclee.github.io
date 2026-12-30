@@ -20,7 +20,7 @@ My resume is [available here](/ResearchResumeAUG26.pdf).
 2. Lee, Andy, Naina Balepur, and Hari Sundaram. "Friends with costs and benefits: community formation with myopic, boundedly-rational actors." Applied Network Science (2026).
    - [Available here (open access)](https://link.springer.com/article/10.1007/s41109-026-00835-x)
    - _We show how explicitly accounting for attention scarcity is key to accurately modeling social network._ 
-3. Lee, Andy C.. "Analysis of Covariance Intersection For Triangulation." , Aug. 2024.
+3. Lee, Andy C. "Analysis of Covariance Intersection For Triangulation." Sandia Technical Reports, Aug. 2024.
    - [Available here](https://doi.org/10.2172/2429882)
    - _We show how different numerical issues can arise for covariance intersection based triangulation as well as different methods for resolving these issues._
 4. Dean, Abdullah, et al. "Firefighting on the hexagonal grid." Discrete Applied Mathematics 305 (2021): 16-22.
