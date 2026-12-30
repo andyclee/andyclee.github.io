@@ -25,7 +25,7 @@ My resume is [available here](/ResearchResumeAUG26.pdf).
    - _We show how different numerical issues can arise for covariance intersection based triangulation as well as different methods for resolving these issues._
 4. Dean, Abdullah, et al. "Firefighting on the hexagonal grid." Discrete Applied Mathematics 305 (2021): 16-22.
    - [Available here (open access)](https://www.sciencedirect.com/science/article/pii/S0166218X21003383)
-   - _We work on a conjecture regarding whether spread can be contained on a hexagonal grid._
+   - _We show the sharpness of a conjecture regarding whether spread can be contained on a hexagonal grid._
 
 Prior to grad school I worked at Facebook on the ads signals team. During my PhD I have interned at Sandia National Labs (see report on covariance intersection) and will be interning at Pinterest this coming summer 2027 working on RL focused research (please say hello if you will be in SF!).
 
