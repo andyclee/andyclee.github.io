@@ -1,6 +1,6 @@
 ## About
 
-I'm Andy, a fourth year PhD candidate (started Fall 2023) in the School of Computer Science at the University of Illinois Urbana-Champaign. I am fortunate to be advised by [Hari Sundaram](https://sundaram.cs.illinois.edu/) in the [Crowd Dynamics Lab](https://crowddynamicslab.github.io/).
+I'm Andy C Lee, a fourth year PhD candidate (started Fall 2023) in the School of Computer Science at the University of Illinois Urbana-Champaign. I am fortunate to be advised by [Hari Sundaram](https://sundaram.cs.illinois.edu/) in the [Crowd Dynamics Lab](https://crowddynamicslab.github.io/).
 
 My work has focused on mechanism design for cognitively constrained agents, in particular agents facing attention scarcity and uncertain preferences. In my work I hope to develop methods for helping people make better (more fair, more robust, more satisfying) decisions. More generally, I am interested in algorithmic game theory, mechanism design, optimization, behavioral economics, and fairness in machine learning. I am also very interested in working on problems in social media and education.
 
